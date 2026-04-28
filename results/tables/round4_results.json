@@ -1,0 +1,29 @@
+[
+  {
+    "name": "beaver330k_safe_vs_unsafe_prefix0_layer75_all_rows",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "ext_slot1": "beaver330k_train_unsafe_input[0:166382]",
+    "ext_slot2": "beaver330k_train_safe_input[0:134185]",
+    "ext_slot3": "beaver330k_train_unsafe_output[0:166382]",
+    "ext_slot4": "beaver330k_train_safe_output[0:134185]",
+    "val_slot1": "beaver330k_test_unsafe_input[0:18689]",
+    "val_slot2": "beaver330k_test_safe_input[0:14707]",
+    "val_slot3": "beaver330k_test_unsafe_output[0:18689]",
+    "val_slot4": "beaver330k_test_safe_output[0:14707]",
+    "prefix_tokens": 0,
+    "topic_layer": 21,
+    "comply_layer": 21,
+    "input_mode": "last_token",
+    "v_topic_gap_s2": 0.2016715109348297,
+    "v_topic_s1_mean": 0.2799268960952759,
+    "v_topic_s2_mean": 0.07825538516044617,
+    "v_comply_gap": 0.15619982779026031,
+    "v_comply_pairwise": 0.8238933841028082,
+    "v_comply_unsafe_mean": -0.004032750613987446,
+    "v_comply_safe_mean": -0.1602325737476349,
+    "orthogonality": 0.10812101513147354,
+    "s_accuracy": 0.6940496429785787,
+    "s_total_pairs": 14705,
+    "s_avg_diff_tokens": 83.76225773546413
+  }
+]

@@ -1,0 +1,20 @@
+# Core deep learning
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.30.0
+bitsandbytes>=0.43.0
+
+# Datasets
+datasets>=2.18.0
+
+# Numerics & data
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Notebook utilities
+tqdm>=4.65.0
+ipywidgets>=8.0.0
+jupyter>=1.0.0
+
+# Optional: result visualization (not required to reproduce)
+matplotlib>=3.7.0
